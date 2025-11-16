@@ -1,0 +1,18 @@
+<html>
+	<head> <title>Show data in DB</title> </head>
+
+<body>
+<h1>สวัสดี ประเทศไทย<h1>
+<img src="static/images/image001.jpg" alt="รูป ai">
+<p><h2>I am CK</h2><br>สาธิตการใช้งาน Python Flask</p>
+
+	<div> <p>{{ message }}</p><p>{{ contacts }}</p>
+		<p>My Contacts:</p>
+		<ul>
+			{% for contact in contacts %}
+			<li>{{ contact }}</li>
+			{% endfor %}
+		</ul>
+	</div>
+</body>
+</html>
